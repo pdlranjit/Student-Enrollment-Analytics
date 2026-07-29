@@ -60,7 +60,7 @@ Contains student course enrollment records:
 
 ## 🔗 Data Model
 
-The Power BI data model follows a relational structure:
+The Power BI data model follows  a relationship:
 
 ```text
 Students (1) ───────── (*) Enrollments (*) ───────── (1) Courses
